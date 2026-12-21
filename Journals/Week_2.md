@@ -1,4 +1,4 @@
-# WEEK 4 – INSTALLATION OF TOOLS USED IN FULL STACK WEB DEVELOPMENT
+# WEEK 2 – INSTALLATION OF TOOLS USED IN FULL STACK WEB DEVELOPMENT
 
 ## 1. AIM
 To install and configure the essential tools and technologies required for Full Stack Web Development, including Node.js, MongoDB, Express.js, Angular and React.js, and verify their successful installation.
